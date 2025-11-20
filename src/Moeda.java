@@ -1,4 +1,4 @@
-public record Moeda(String base_code,
-                    String target_code,
-                    double conversion_resulte) {
+import java.util.Map;
+
+public record Moeda(String base_code, Map<String, Double> conversion_rates) {
 }
